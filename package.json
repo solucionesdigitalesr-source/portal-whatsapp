@@ -1,0 +1,17 @@
+{
+  "name": "portal-whatsapp-online",
+  "version": "1.0.0",
+  "description": "Portal WhatsApp con Builderbot API - Online Version",
+  "main": "index.html",
+  "type": "module",
+  "dependencies": {
+    "@vercel/node": "^3.0.0"
+  },
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Build completed'",
+    "deploy": "vercel --prod"
+  },
+  "keywords": ["whatsapp", "builderbot", "portal", "vercel"],
+  "author": "Tu Nombre"
+}
